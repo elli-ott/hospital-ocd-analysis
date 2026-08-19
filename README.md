@@ -1,6 +1,4 @@
 # hospital-ocd-analysis
-Comprehensive analysis of OCD patients data including demographics.
-
 Comprehensive analysis of OCD patients’ data to identify patterns, trends, and insights related to patient demographics, symptoms, treatment, and clinical outcomes.
 
 📌 Project Overview
