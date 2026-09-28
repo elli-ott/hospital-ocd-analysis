@@ -1,11 +1,11 @@
 # hospital-ocd-analysis
 Comprehensive analysis of OCD patients’ data to identify patterns, trends, and insights related to patient demographics, symptoms, treatment, and clinical outcomes.
 
-📌 Project Overview
+Project Overview
 
 This project analyzes hospital data relating to patients diagnosed with Obsessive-Compulsive Disorder (OCD). The goal is to clean, explore, analyze, and visualize the data to uncover meaningful insights that can support better understanding of patient characteristics and treatment outcomes.
 
-📂 Files in This Repository
+Files in This Repository
 
 * hospital DB schema — Database structure/schema used for the project.
 * hospital_data.csv — Raw hospital patient dataset.
@@ -13,14 +13,14 @@ This project analyzes hospital data relating to patients diagnosed with Obsessiv
 * sql project.sql — SQL queries used for data cleaning, transformation, and analysis.
 * README.md — Project documentation.
 
-🛠️ Tools Used
+Tools Used
 
 * SQL — Data cleaning, transformation, querying, and analysis
 * Microsoft Excel — Data preparation and initial exploration
 * Power BI — Data visualization and dashboard creation
 * GitHub — Project documentation and version control
 
-🔍 Key Analysis Areas
+Key Analysis Areas
 
 The analysis focuses on:
 
@@ -32,11 +32,11 @@ The analysis focuses on:
 * Hospital and clinical trends
 * Relationships between patient characteristics and treatment outcomes
 
-📊 Dashboard
+Dashboard
 
 The Power BI dashboard provides interactive visualizations that allow users to explore the patient data and identify important patterns and trends.
 
-🎯 Project Objectives
+Project Objectives
 
 1. Clean and prepare the hospital dataset.
 2. Explore patient demographics and clinical characteristics.
@@ -45,7 +45,7 @@ The Power BI dashboard provides interactive visualizations that allow users to e
 5. Identify patterns and trends within the dataset.
 6. Present insights in a clear and understandable format.
 
-💡 Key Skills Demonstrated
+Key Skills Demonstrated
 
 * Data Cleaning
 * Exploratory Data Analysis
@@ -57,7 +57,7 @@ The Power BI dashboard provides interactive visualizations that allow users to e
 * Data Storytelling
 * Git & GitHub
 
-👨‍💻 Author
+Author
 
 Elliot Teye
 
